@@ -1,4 +1,4 @@
-[[Home|Public-Cell-Painting-Wiki]]
+[[Home]]
 
 [[Cell Painting features|What-do-Cell-Painting-features-mean?]]
 
