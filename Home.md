@@ -7,7 +7,7 @@ It is intended to be read alongside the paper ([final Nature Protocols version](
 See the [README](https://github.com/carpenterlab/2016_bray_natprot/blob/master/README.md) for the supplementary website of the paper.
 
 Create a [github account](https://help.github.com/articles/signing-up-for-a-new-github-account/) to edit this page or email your tip to imagingadmin@broadinstitute.org
-
+- [Video introduction to exploring Cell Painting profile data](#Video-introduction-to-exploring-Cell-Painting-profile-data)
 - [Updates to the Cell Painting protocol](#updates-to-the-cell-painting-protocol)
   * [Changes in the official protocol to create v3-Cimini et al. in preparation](#changes-in-the-official-protocol-to-create-v3-cimini-et-al-in-preparation)
   * [Changes in the official protocol to create v2.5-Chandrasekaran et al. 2021](#changes-in-the-official-protocol-to-create-v25-chandrasekaran-et-al-2021)
@@ -47,6 +47,10 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
   * [Publications not associated with a public dataset](#publications-not-associated-with-a-public-dataset)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+# Video introduction to exploring Cell Painting profile data
+Part 1: https://www.youtube.com/0nkYDeekhtQ
+Part 2: https://www.youtube.com/r9mN6MsxUb0
 
 # Updates to the Cell Painting protocol
 ## Changes in the official protocol to create v3-Cimini et al. in preparation
