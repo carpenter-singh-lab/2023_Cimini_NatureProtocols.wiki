@@ -49,8 +49,7 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 # Video introduction to exploring Cell Painting profile data
-Part 1: https://www.youtube.com/0nkYDeekhtQ
-Part 2: https://www.youtube.com/r9mN6MsxUb0
+[Part 1](https://youtu.be/0nkYDeekhtQ) | [Part 2](https://youtu.be/r9mN6MsxUb0)
 
 # Updates to the Cell Painting protocol
 ## Changes in the official protocol to create v3-Cimini et al. in preparation
