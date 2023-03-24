@@ -5,7 +5,7 @@ Welcome to the Cell Painting wiki! This page is intended for the scientific comm
 It is intended to be read alongside the current Nature Protocols paper and to provide material that supplements that. Please be careful not to add content that is redundant relative to the paper.
 
 Create a [github account](https://help.github.com/articles/signing-up-for-a-new-github-account/) to edit this page or email your tip to imagingadmin@broadinstitute.org
-- [Introductions to exploring Cell Painting profile data](#Introduction-to-exploring-Cell-Painting-profile-data)
+- [Introductions to exploring Cell Painting profile data](#Introductions-to-exploring-Cell-Painting-profile-data)
 - [Updates to the Cell Painting protocol](#updates-to-the-cell-painting-protocol)
   * [Changes in the official protocol to create v3-Cimini et al. 2023](#changes-in-the-official-protocol-to-create-v3-cimini-et-al-2023)
   * [Changes in the official protocol to create v2.5-Chandrasekaran et al. 2021](#changes-in-the-official-protocol-to-create-v25-chandrasekaran-et-al-2021)
@@ -52,7 +52,7 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
 * Tutorial: [Interpreting Image-based Profiles using Similarity Clustering and Single-Cell Visualization](https://currentprotocols.onlinelibrary.wiley.com/doi/10.1002/cpz1.713)
 
 # Updates to the Cell Painting protocol
-## Changes in the official protocol to create v3-Cimini et al. Nature Protocols 2023
+## Changes in the official protocol to create v3-Cimini et al. 2023
 * The JUMP-Cell Painting Consortium performed extensive optimization in 2020-2021 to yield [Cell Painting Protocol v3](https://github.com/carpenterlab/2016_bray_natprot/raw/master/supplementary_files/CellPaintingProtocol_v3.docx) (2021_03_19)
 * v3 of the protocol, and the data used to drive the changes made, is described more fully in our BioRxiv preprint: https://www.biorxiv.org/content/10.1101/2022.07.13.499171
 * The new [Nature Protocols paper-coming soon!] version (v3) differs from the previous [Nature Protocols paper](http://www.nature.com/nprot/journal/v11/n9/full/nprot.2016.105.html) version (v2) in these ways:
