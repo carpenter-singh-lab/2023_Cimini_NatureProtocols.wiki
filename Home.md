@@ -2,12 +2,12 @@
 
 Welcome to the Cell Painting wiki! This page is intended for the scientific community to add their tips and tricks about running the assay.
 
-It is intended to be read alongside the paper ([final Nature Protocols version](http://www.nature.com/nprot/journal/v11/n9/full/nprot.2016.105.html); [BioRxiv pre-print version](http://biorxiv.org/content/early/2016/04/25/049817)) and to provide material that supplements that. Please be careful not to add content that is redundant relative to that paper.
+It is intended to be read alongside the current Nature Protocols paper and to provide material that supplements that. Please be careful not to add content that is redundant relative to the paper.
 
-See the [README](https://github.com/carpenterlab/2016_bray_natprot/blob/master/README.md) for the supplementary website of the paper.
+% See the [README](https://github.com/carpenterlab/2016_bray_natprot/blob/master/README.md) for the supplementary website of the paper.
 
 Create a [github account](https://help.github.com/articles/signing-up-for-a-new-github-account/) to edit this page or email your tip to imagingadmin@broadinstitute.org
-- [Video introduction to exploring Cell Painting profile data](#Video-introduction-to-exploring-Cell-Painting-profile-data)
+- [Introductions to exploring Cell Painting profile data](#Introduction-to-exploring-Cell-Painting-profile-data)
 - [Updates to the Cell Painting protocol](#updates-to-the-cell-painting-protocol)
   * [Changes in the official protocol to create v3-Cimini et al. 2023](#changes-in-the-official-protocol-to-create-v3-cimini-et-al-2023)
   * [Changes in the official protocol to create v2.5-Chandrasekaran et al. 2021](#changes-in-the-official-protocol-to-create-v25-chandrasekaran-et-al-2021)
@@ -48,13 +48,15 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
-# Video introduction to exploring Cell Painting profile data
-[Part 1](https://youtu.be/0nkYDeekhtQ) | [Part 2](https://youtu.be/r9mN6MsxUb0)
+# Introductions to exploring Cell Painting profile data
+* Videos: [Part 1](https://youtu.be/0nkYDeekhtQ) | [Part 2](https://youtu.be/r9mN6MsxUb0)
+* Blog post: [Help! Interpreting image-based profiles](https://carpenter-singh-lab.broadinstitute.org/blog/help-interpreting-image-based-profiles)
+* Tutorial: [Interpreting Image-based Profiles using Similarity Clustering and Single-Cell Visualization](https://currentprotocols.onlinelibrary.wiley.com/doi/10.1002/cpz1.713)
 
 # Updates to the Cell Painting protocol
 ## Changes in the official protocol to create v3-Cimini et al. Nature Protocols 2023
 * The JUMP-Cell Painting Consortium performed extensive optimization in 2020-2021 to yield [Cell Painting Protocol v3](https://github.com/carpenterlab/2016_bray_natprot/raw/master/supplementary_files/CellPaintingProtocol_v3.docx) (2021_03_19)
-* v3 of the protocol, and the data used to drive the changes made, is described more fully in our BioRxiv preprint: https://www.biorxiv.org/content/10.1101/2022.07.13.499171v1
+* v3 of the protocol, and the data used to drive the changes made, is described more fully in our BioRxiv preprint: https://www.biorxiv.org/content/10.1101/2022.07.13.499171
 * The new [Nature Protocols paper-coming soon!] version (v3) differs from the previous [Nature Protocols paper](http://www.nature.com/nprot/journal/v11/n9/full/nprot.2016.105.html) version (v2) in these ways:
 1. No media removal before addition of MitoTracker to minimize the loss of cells
 1. Combining permeabilization and staining steps to make the process more automation friendly
@@ -78,8 +80,8 @@ This version of the protocol contains most though not all the changes in v3; it 
 1. Our recommendation for MitoTracker staining concentration remains at 500nM, but previous versions of the protocol used instructions that unintentionally lead to a lower final concentration (375nM). The current protocol ensures a 500nM concentration after dilution.
 
 ## Changes in the official protocol to create v2-Bray et al. 2016
-The [Nature Protocols paper](http://www.nature.com/nprot/journal/v11/n9/full/nprot.2016.105.html) version (v2) differs from the previous ([Gustafsdottir 2013](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0080999)) version (v1) in three ways:
-
+The [Nature Protocols paper](http://www.nature.com/nprot/journal/v11/n9/full/nprot.2016.105.html) and [BioRxiv pre-print version](http://biorxiv.org/content/early/2016/04/25/049817) version (v2) differs from the previous ([Gustafsdottir 2013](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0080999)) version (v1) in three ways:
+ 
 1. The Nature Protocols version specifies that staining with WGA should be done after fixation. In Gustafsdottir 2013, staining with WGA was done before fixation, during the live cell staining step, which was chosen because it resolved distorted WGA signals seen when permeabilization step was too long, as often necessary when processing a large number of plates). The Nature Protocols switch to using WGA post-fixation was a result of our experiments where we found that if we optimized WGA staining appropriately on fixed cells, the required concentration goes down significantly (40-fold, from 60 µg/mL to 1.5 μg/ml).
 1. Phalloidin concentration was diluted 5-fold, from 25 µL/mL to 5 μl/ml.
 1. Phalloidin also got bumped from an Alexa Fluor 594 conjugate to Alexa Fluor 568, and WGA from Alexa Fluor 594 to Alexa Fluor 555.
