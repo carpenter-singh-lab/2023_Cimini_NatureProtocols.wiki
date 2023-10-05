@@ -91,7 +91,7 @@ Neurons: Some tips when working with neurons from Matthew Tegtmeyer in the Ralda
 
 Organoids: A preprint describes an adaptation of the protocol for 3D organoids/tumoroids: "Evaluating Drug Response in 3D Triple Negative Breast Cancer Tumoroids with High Content Imaging and Analysis" Sirenko et al. https://doi.org/10.21203/rs.3.rs-1859525/v1
 
-Suspension cells: As mentioned by Spring Discovery at SLAS 2021: "Luckily most of these cells can be coaxed into being somewhat adherent under the right conditions. The process involves plating the cells in a serum-free media for 30-60 minutes before layering a high-serum concentration trigger media along with gentle centrifugation. That said, we acknowledge that this process is going to result in some bias in the final populations."
+Suspension cells: As mentioned by Spring Discovery at SLAS 2021: "Luckily most of these cells can be coaxed into being somewhat adherent under the right conditions. The process involves plating the cells in a serum-free media for 30-60 minutes before layering a high-serum concentration trigger media along with gentle centrifugation. That said, we acknowledge that this process is going to result in some bias in the final populations." Separately, we’ve been told BlueWasher works well for suspension cells for Cell Painting.
 
 ## Plate layout and selection of replicates and controls
 How many replicates? Using the TA-ORF pilot genetic perturbation experiment (Rohban et al.) data, Shantanu Singh found that performance drops marginally if we reduce from n=5 to n=4, but drops much more as we drop to n=3. Details:
