@@ -96,6 +96,7 @@ The [Nature Protocols paper](http://www.nature.com/nprot/journal/v11/n9/full/npr
 
 # Cell Painting datasets and publications
 Please see the Cell Painting Gallery (we no longer maintain a list of papers here): https://broad.io/CellPaintingGallery
+See also the site maintained by the CytoData Society: https://github.com/cytodata/awesome-cytodata
 
 # Experimental design considerations
 ## Cell type
