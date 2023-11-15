@@ -5,11 +5,14 @@ Welcome to the Cell Painting wiki! This page is intended for the scientific comm
 It is intended to be read alongside the current Nature Protocols paper and to provide material that supplements that. Please be careful not to add content that is redundant relative to the paper.
 
 Create a [github account](https://help.github.com/articles/signing-up-for-a-new-github-account/) to edit this page or email your tip to imagingadmin@broadinstitute.org
-- [Introductions to exploring Cell Painting profile data](#Introductions-to-exploring-Cell-Painting-profile-data)
+
+- [Introductions to exploring Cell Painting profile data](#introductions-to-exploring-cell-painting-profile-data)
 - [Updates to the Cell Painting protocol](#updates-to-the-cell-painting-protocol)
   * [Changes in the official protocol to create v3-Cimini et al. 2023](#changes-in-the-official-protocol-to-create-v3-cimini-et-al-2023)
   * [Changes in the official protocol to create v2.5-Chandrasekaran et al. 2021](#changes-in-the-official-protocol-to-create-v25-chandrasekaran-et-al-2021)
   * [Changes in the official protocol to create v2-Bray et al. 2016](#changes-in-the-official-protocol-to-create-v2-bray-et-al-2016)
+- [Cell Painting papers to get oriented](#cell-painting-papers-to-get-oriented)
+- [Cell Painting datasets and publications](#cell-painting-datasets-and-publications)
 - [Experimental design considerations](#experimental-design-considerations)
   * [Cell type](#cell-type)
   * [Plate layout and selection of replicates and controls](#plate-layout-and-selection-of-replicates-and-controls)
@@ -27,8 +30,9 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
     + [Computing system](#computing-system)
     + [Image data exploration software](#image-data-exploration-software)
 - [Procedure](#procedure)
-  * [Cell Culture](#cell-culture)
-  * [Staining and Fixation](#staining-and-fixation)
+    + [Cell Culture](#cell-culture)
+    + [Chemical addition](#chemical-addition)
+    + [Fixation and staining](#fixation-and-staining)
     + [MitoTracker stain](#mitotracker-stain)
     + [Fixation time](#fixation-time)
     + [Storage time](#storage-time)
@@ -40,9 +44,6 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
   * [Normalize morphological features across plates](#normalize-morphological-features-across-plates)
   * [Create per-well profiles](#create-per-well-profiles)
   * [Data analysis](#data-analysis)
-- [Cell Painting datasets and publications (please create a Github account add any that are missing!)](#cell-painting-datasets-and-publications--please-create-a-github-account-add-any-that-are-missing--)
-  * [Datasets and associated publications](#datasets-and-associated-publications)
-  * [Publications not associated with a public dataset](#publications-not-associated-with-a-public-dataset)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -84,6 +85,17 @@ The [Nature Protocols paper](http://www.nature.com/nprot/journal/v11/n9/full/npr
 1. Phalloidin concentration was diluted 5-fold, from 25 µL/mL to 5 μl/ml.
 1. Phalloidin also got bumped from an Alexa Fluor 594 conjugate to Alexa Fluor 568, and WGA from Alexa Fluor 594 to Alexa Fluor 555.
 
+# Cell Painting papers to get oriented
+- *Cimini, et al. Nat Protocols 2023:* Details the full protocol, with troubleshooting
+- *Caicedo et al. Nature Methods 2017 best practices:* A collaboration between ~20 labs, this outlines a typical workflow for data analysis and discusses choices at each stage
+- *Chandrasekaran, et al. Nat Reviews Drug Discovery 2020:* A review article describing successes and opportunities in image-based profiling 
+- *Poulsen lab paper:* https://www.sciencedirect.com/science/article/pii/S096808961930416X : A nice explainer that adds to the Bray Nature Protocols article, and also uncovers the mechanism of action of a drug (9-methylstreptimidone as a protein synthesis inhibitor)
+- Pahl A, Sievers S. The cell painting assay as a screening tool for the discovery of bioactivities in new chemical matter. In: Ziegler S, Waldmann H, eds. Systems chemical biology. New York, NY: Humana Press; 2019:115–126.
+- *Pahl A., Sievers S. (2019) The Cell Painting Assay as a Screening Tool for the Discovery of Bioactivities in New Chemical Matter. In: Ziegler S., Waldmann H. (eds) Systems Chemical Biology. Methods in Molecular Biology, vol 1888. Humana Press, New York, NY. 
+[Pahl-Sievers2019_Protocol_TheCellPaintingAssayAsAScreeni.pdf](https://github.com/carpenterlab/2016_bray_natprot/files/8180806/Pahl-Sievers2019_Protocol_TheCellPaintingAssayAsAScreeni.pdf)
+
+# Cell Painting datasets and publications
+Please see the Cell Painting Gallery (we no longer maintain a list of papers here): https://broad.io/CellPaintingGallery
 
 # Experimental design considerations
 ## Cell type
@@ -197,16 +209,3 @@ Be consistent in the order images are acquired; it's possible that some channels
 * Rebecca Senft of the Cimini lab at Broad Institute wrote a [blog post](https://carpenter-singh-lab.broadinstitute.org/node/4312) about how to normalize Cell Painting data.
 ## Create per-well profiles
 ## Data analysis
-
-# Cell Painting datasets and publications (please create a Github account add any that are missing!)
-## Datasets and associated publications
-This [spreadsheet](https://docs.google.com/spreadsheets/d/1V06TNYbNOikv7u_Mfn04XKe2cylUm02ldJAl58LgYws/) lists publicly available Cell Painting datasets and related publications
-## Publications not associated with a public dataset
-- *Bray Nat Protocols:* Details the full protocol, with troubleshooting
-- *Pahl A., Sievers S. (2019) The Cell Painting Assay as a Screening Tool for the Discovery of Bioactivities in New Chemical Matter. In: Ziegler S., Waldmann H. (eds) Systems Chemical Biology. Methods in Molecular Biology, vol 1888. Humana Press, New York, NY. 
-[Pahl-Sievers2019_Protocol_TheCellPaintingAssayAsAScreeni.pdf](https://github.com/carpenterlab/2016_bray_natprot/files/8180806/Pahl-Sievers2019_Protocol_TheCellPaintingAssayAsAScreeni.pdf)
-
-- *Caicedo best practices:* A collaboration between ~20 labs, this outlines a typical workflow for data analysis and discusses choices at each stage
-- *Caicedo applications review:* A review article describing successes and opportunities in image-based profiling 
-- *Poulsen lab paper:* https://www.sciencedirect.com/science/article/pii/S096808961930416X : A nice explainer that adds to the Bray Nature Protocols article, and also uncovers the mechanism of action of a drug (9-methylstreptimidone as a protein synthesis inhibitor)
-- Pahl A, Sievers S. The cell painting assay as a screening tool for the discovery of bioactivities in new chemical matter. In: Ziegler S, Waldmann H, eds. Systems chemical biology. New York, NY: Humana Press; 2019:115–126.
