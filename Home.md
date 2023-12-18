@@ -121,6 +121,9 @@ The JUMP-Cell Painting Consortium developed standards and optimized processes to
 * JUMP-Target: Lists and 384-well plate maps of 306 compounds and corresponding genetic perturbations, designed to assess connectivity in profiling assays. JUMP-Target is described here: https://github.com/jump-cellpainting/JUMP-Target 
 * JUMP-MOA: List and a 384-well plate map of 90 compounds in quadruplicate (corresponding to 47 mechanism-of-action classes), designed to assess designed to assess connectivity in profiling assays. JUMP-MOA is described here: https://github.com/jump-cellpainting/JUMP-MOA 
 
+### Negative controls
+We typically recommend a minimum of 16 negative controls per plate for negcon normalization (which in most cases we recommend - see link to blog post below). 
+
 ## Perturbations and/or timepoints
 The Carpenter lab tested 24 vs 48 hours incubation with compound in a very informal experiment years ago; evaluation was challenging due to the lack of ground truth for the compounds tested. We saw more compounds distinguishable from neg controls at the longer timepoint. I don't believe we ever tested even longer timepoints; our anxiety has been that at very long timepoints one would begin to see major nonspecific toxicity that would begin to make distinct compounds look similar, but we have no experimental evidence of this. I think it is worth testing longer timepoints.
 
