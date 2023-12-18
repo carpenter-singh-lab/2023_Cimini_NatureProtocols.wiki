@@ -18,6 +18,7 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
   * [Plate layout and selection of replicates and controls](#plate-layout-and-selection-of-replicates-and-controls)
     + [Carpenter lab control compounds](#carpenter-lab-control-compounds)
     + [JUMP control compounds](#jump-control-compounds)
+    + [Negative controls](#negative-controls)
   * [Perturbations and/or timepoints](#perturbations-and-or-timepoints)
   * [Alternate stains](#alternate-stains)
 - [Materials](#materials)
