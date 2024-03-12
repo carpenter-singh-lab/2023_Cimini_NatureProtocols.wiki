@@ -57,7 +57,7 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
 ## Changes in the official protocol to create v3-Cimini et al. 2023
 * The JUMP-Cell Painting Consortium performed extensive optimization in 2020-2021 to yield [Cell Painting Protocol v3](https://github.com/carpenterlab/2016_bray_natprot/raw/master/supplementary_files/CellPaintingProtocol_v3.docx) (2021_03_19)
 * v3 of the protocol, and the data used to drive the changes made, is described more fully in our BioRxiv preprint: https://www.biorxiv.org/content/10.1101/2022.07.13.499171
-* The new [Nature Protocols paper-coming soon!] version (v3) differs from the previous [Nature Protocols paper](http://www.nature.com/nprot/journal/v11/n9/full/nprot.2016.105.html) version (v2) in these ways:
+* The new [Nature Protocols paper](https://www.nature.com/articles/s41596-023-00840-9) version (v3) differs from the previous [Nature Protocols paper](http://www.nature.com/nprot/journal/v11/n9/full/nprot.2016.105.html) version (v2) in these ways:
 1. No media removal before addition of MitoTracker to minimize the loss of cells
 1. Combining permeabilization and staining steps to make the process more automation friendly
 1. Reduction of Phalloidin 4-fold, from 5µl/ml (33nM) to 1.25µl/ml (8.25nM)
