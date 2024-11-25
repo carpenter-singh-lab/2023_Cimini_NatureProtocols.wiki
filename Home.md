@@ -150,6 +150,7 @@ If you consider swapping out one of the regular Cell Painting stains:
 [[files/Subset_activity_nactive_wells.png|Alternate stains]]
   * In an analysis from 2015-10-12, we came at this question from another direction: For each set of features coming from a channel, how well-correlated are the features' values across replicates of the same samples? Description from Shantanu Singh here: "For one of our Cell Painting experiments, I partitioned the data into two replicate groups (across 2260 pairs in total, 565 unique treatments) and computed the Pearson correlation between these two replicate groups in each of the 1474 features we analyzed. I categorized the features into the channel, compartment (Cell, Nucleus, or Cytoplasm), and very roughly into feature type (Shape, Texture, etc.). The plot shows the distribution of Pearson correlations for each features group. Please note that these features correspond to per-well medians, not single cell."
 [[files/feature_rep_cor_2015-10-12_4ae9e11a_corfeat.png|Feature correlation]]
+  * The most comprehensive analysis of the impact of dropping individual channels is described in the supplement of [Cimini et al., Nature Protocols 2023](https://pubmed.ncbi.nlm.nih.gov/37344608/) (Extended Data Figures 7-9). 
 
 # Materials
 ## Reagents and Reagent Setup
