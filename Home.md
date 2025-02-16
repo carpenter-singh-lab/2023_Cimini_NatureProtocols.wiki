@@ -2,7 +2,7 @@
 
 Welcome to the Cell Painting wiki! This page is intended for the scientific community to add their tips and tricks about running the assay.
 
-It is intended to be read alongside the current Nature Protocols paper and to provide material that supplements that. Please be careful not to add content that is redundant relative to the paper.
+It is intended to be read alongside the Cimini, et al. [Nature Protocols paper](https://www.nature.com/articles/s41596-023-00840-9) and to provide material that supplements that. Please be careful not to add content that is redundant relative to the paper.
 
 Create a [github account](https://help.github.com/articles/signing-up-for-a-new-github-account/) to edit this page or email your tip to imagingadmin@broadinstitute.org
 
