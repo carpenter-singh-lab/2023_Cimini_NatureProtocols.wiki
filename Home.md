@@ -92,7 +92,7 @@ The [Nature Protocols paper](http://www.nature.com/nprot/journal/v11/n9/full/npr
  
 1. The Nature Protocols version specifies that staining with WGA should be done after fixation. In Gustafsdottir 2013, staining with WGA was done before fixation, during the live cell staining step, which was chosen because it resolved distorted WGA signals seen when permeabilization step was too long, as often necessary when processing a large number of plates). The Nature Protocols switch to using WGA post-fixation was a result of our experiments where we found that if we optimized WGA staining appropriately on fixed cells, the required concentration goes down significantly (40-fold, from 60 µg/mL to 1.5 μg/ml).
 1. Phalloidin concentration was diluted 5-fold, from 25 µL/mL to 5 μl/ml.
-1. Phalloidin also got bumped from an Alexa Fluor 594 conjugate to Alexa Fluor 568, and WGA from Alexa Fluor 594 to Alexa Fluor 555.
+1. Phalloidin also got bumped from an Alexa Fluor 594 conjugate to Alexa Fluor 568, and WGA from Alexa Fluor 594 to Alexa Fluor 555. This latter change in particular was noted as "594 was changed to 555 because of much lower signal using the Opera Phenix's 560 laser. If we go back to 594, we will need to increase concentration (and therefore cost)." It looks like we considered doing a pilot (but never did, due to the COVID-compressed pilot schedule, as far as we can tell) to test WGA-555 with Phalloidin-594. That implies we didn’t think Phalloidin-594 was BAD, just a worse match for our microscope.
 
 # Cell Painting papers to get oriented
 - *Cimini, et al. Nat Protocols 2023:* Details the full protocol, with troubleshooting
