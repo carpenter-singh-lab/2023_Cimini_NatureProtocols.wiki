@@ -1,11 +1,10 @@
 Cellular morphology is quantified by extracting features from images of cells using the CellProfiler software.
 
-<img src="https://raw.githubusercontent.com/wiki/carpenterlab/2022_Cimini_NatureProtocols/attachments/two-color-image.png" width="400">
+<img src="https://raw.githubusercontent.com/wiki/carpenter-singh-lab/2023_Cimini_NatureProtocols/attachments/two-color-image.png" width="400">
 
 Unlike in the 2-color example above, in the Cell Painting assay, there are 5 imaged channels (that is, 5 colors in “Original image”):
 
-<img src="https://raw.githubusercontent.com/wiki/carpenterlab/2022_Cimini_NatureProtocols/attachments/cellpainting-images.jpg" width="600">
-
+<img src="https://raw.githubusercontent.com/wiki/carpenter-singh-lab/2023_Cimini_NatureProtocols/attachments/cellpainting-images.jpg" width="600">
 
 _The Cell Painting assay in U2OS and A549 cells. The columns display the five channels imaged in the Cell Painting assay protocol (left to right) as imaged using the ImageXpress XLS microscope: Hoechst 33342 (DNA), concanavalin A (endoplasmic reticulum), SYTO 14 (nucleoli and cytoplasmic RNA), phalloidin (actin) and WGA (Golgi and plasma membrane), and MitoTracker Deep Red (mitochondria). Scale bars, 20 µm. From [Bray et al. 2016](http://dx.doi.org/10.1038/nprot.2016.105)_
 
