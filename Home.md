@@ -48,19 +48,17 @@ Create a [github account](https://help.github.com/articles/signing-up-for-a-new-
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
-# Introductions to exploring Cell Painting profile data
-* [Video introduction to morphological profiling](https://youtu.be/0nkYDeekhtQ) 
-* [Blog post: Help! Interpreting image-based profiles](https://carpenter-singh-lab.broadinstitute.org/blog/help-interpreting-image-based-profiles)
-* [GitHub repo with CellProfiler pipelines for extracting features from Cell Painting images](https://github.com/broadinstitute/imaging-platform-pipelines)
-* [What do Cell Painting features mean (Cell Painting wiki)](https://github.com/carpenterlab/2022_Cimini_NatureProtocols/wiki/What-do-Cell-Painting-features-mean%3F) 
-* [How measurements are named (CellProfiler manual)](https://cellprofiler-manual.s3.amazonaws.com/CellProfiler-4.2.1/help/output_measurements.html) 
-* [Definition of all measurements (CellProfiler manual)](https://cellprofiler-manual.s3.amazonaws.com/CellProfiler-4.2.1/modules/measurement.html) 
-* [Tutorial: Current Protocols "Interpreting Image-based Profiles using Similarity Clustering and Single-Cell Visualization"](https://currentprotocols.onlinelibrary.wiley.com/doi/full/10.1002/cpz1.713) 
-* [Written exercise, screenshots of how to use Morpheus, and Jupyter notebook of analyzing some profiling data (GitHub)](https://github.com/broadinstitute/BBBC021_Morpheus_Exercise) 
-* [Video walkthrough of practical use of Morpheus on Cell Painting data (same data as above)](https://youtu.be/r9mN6MsxUb0) 
-* [Introduction to the Image-Based Profiling Handbook](https://cytomining.github.io/profiling-handbook/01-overview.html)
-* [Current Cell Painting protocol paper; Figure 6 and Supplemental Figures 7-8 assess feature importance](https://www.biorxiv.org/content/10.1101/2022.07.13.499171v1.full)  
-* [QC on high content imaging datasets](https://youtu.be/5pAcdd_Nn00?si=i9u3wNexLHhOQpyG)
+# Introductions to Cell Painting
+
+See our web page [Guide to Cell Painting for Biologists](https://ciminilab.github.io/GuideToCellPainting/) for curated lists of resources to answer:
+- What is Cell Painting?
+- What can Cell Painting do?
+- How can I modify the Cell Painting Assay
+- How do I perform image analysis on Cell Painting images?
+- How do I make Cell Painting profiles?
+- How do I explore biology in Cell Painting profiles?
+- How do I understand Cell Painting features?
+- How do I find published Cell Painting data?
 
 # Updates to the Cell Painting protocol
 ## Changes in the official protocol to create v3-Cimini et al. 2023
