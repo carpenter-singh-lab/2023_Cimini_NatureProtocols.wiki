@@ -7,6 +7,7 @@ It is intended to be read alongside the Cimini, et al. [Nature Protocols paper](
 Create a [github account](https://help.github.com/articles/signing-up-for-a-new-github-account/) to edit this page or email your tip to imagingadmin@broadinstitute.org
 
 - [Introductions to exploring Cell Painting profile data](#introductions-to-exploring-cell-painting-profile-data)
+
 - [Updates to the Cell Painting protocol](#updates-to-the-cell-painting-protocol)
   * [Changes in the official protocol to create v3-Cimini et al. 2023](#changes-in-the-official-protocol-to-create-v3-cimini-et-al-2023)
   * [Changes in the official protocol to create v2.5-Chandrasekaran et al. 2021](#changes-in-the-official-protocol-to-create-v25-chandrasekaran-et-al-2021)
@@ -59,6 +60,20 @@ See our web page [Guide to Cell Painting for Biologists](https://ciminilab.githu
 - How do I explore biology in Cell Painting profiles?
 - How do I understand Cell Painting features?
 - How do I find published Cell Painting data?
+
+# Introductions to Cell Painting Analysis
+
+*  [JUMP Cell Painting Hub](https://broad.io/jump)
+Landing page for the JUMP-Cell Painting Consortium's public datasets, tools, and documentation, including notebooks and orientation to analyzing and exploring with image profiles.
+
+*  [A Guide to Cell Painting](https://ciminilab.github.io/GuideToCellPainting/)
+The Cimini Lab's community-maintained guide covering experimental design, staining, imaging, and image analysis best practices — a great starting point before you touch any data.
+
+*  [Srijit Seal's Interactive Cell Painting Tutorial](https://www.linkedin.com/posts/srijitseal_excited-to-share-my-latest-interactive-tutorial-activity-7381881743009804288-Z-7D/)
+A hands-on tutorial (built in marimo's molab) that walks through using CellProfiler features to predict biological assay outcomes. Covers exploring high-dimensional imaging data, training and tuning Random Forest models, evaluating performance, and visualizing feature importance and PCA to surface underlying patterns.
+
+*  [Help! Interpreting Image-Based Profiles](https://carpenter-singh-lab.broadinstitute.org/blog/help-interpreting-image-based-profiles)
+A practical blog post from the Carpenter–Singh Lab offering guidance and troubleshooting tips for making biological sense of image-based profiles once you have them in hand.
 
 # Updates to the Cell Painting protocol
 ## Changes in the official protocol to create v3-Cimini et al. 2023
