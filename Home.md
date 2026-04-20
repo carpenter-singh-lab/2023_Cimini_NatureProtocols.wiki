@@ -6,7 +6,8 @@ It is intended to be read alongside the Cimini, et al. [Nature Protocols paper](
 
 Create a [github account](https://help.github.com/articles/signing-up-for-a-new-github-account/) to edit this page or email your tip to imagingadmin@broadinstitute.org
 
-- [Introductions to exploring Cell Painting profile data](#introductions-to-exploring-cell-painting-profile-data)
+- [Introductions to Cell Painting](#introductions-to-cell-painting)
+- [Introductions to Cell Painting Analysis](#introductions-to-cell-painting-analysis)
 
 - [Updates to the Cell Painting protocol](#updates-to-the-cell-painting-protocol)
   * [Changes in the official protocol to create v3-Cimini et al. 2023](#changes-in-the-official-protocol-to-create-v3-cimini-et-al-2023)
